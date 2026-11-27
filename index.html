@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">✦ PromptCraft AI</div>
+            <p class="tagline">Create better prompts. Get better answers.</p>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h1>AI Prompt Generator</h1>
+                <p>
+                    Build clear and effective AI prompts for your
+                    academic projects, assignments and learning.
+                </p>
+            </section>
+
+            <div class="content">
+
+                <!-- Input Section -->
+                <section class="form-section">
+                    <h2>Build Your Prompt</h2>
+                    <p class="section-desc">
+                        Fill in the details below to create your prompt.
+                    </p>
+
+                    <div class="input-group">
+                        <label for="role">1. Role</label>
+                        <input type="text" id="role"
+                        placeholder="e.g. Act as a Computer Science Teacher">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="task">2. Task</label>
+                        <textarea id="task" rows="3"
+                        placeholder="What should the AI do?"></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="context">3. Context</label>
+                        <textarea id="context" rows="3"
+                        placeholder="Provide background information..."></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="constraints">4. Constraints</label>
+                        <textarea id="constraints" rows="3"
+                        placeholder="Mention any rules or limitations..."></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="format">5. Output Format</label>
+                        <select id="format">
+                            <option value="">Select output format</option>
+                            <option value="Bullet Points">Bullet Points</option>
+                            <option value="Paragraph">Paragraph</option>
+                            <option value="Step-by-Step Guide">Step-by-Step Guide</option>
+                            <option value="Table">Table</option>
+                            <option value="Essay">Essay</option>
+                            <option value="Code">Code</option>
+                        </select>
+                    </div>
+
+                    <button class="generate-btn" id="generateBtn">
+                        ✨ Generate Prompt
+                    </button>
+
+                    <button class="clear-btn" id="clearBtn">
+                        Clear All
+                    </button>
+                </section>
+
+                <!-- Output Section -->
+                <section class="output-section">
+                    <h2>Generated Prompt</h2>
+                    <p class="section-desc">
+                        Your AI prompt will appear here.
+                    </p>
+
+                    <div class="output-box" id="output">
+                        <p class="placeholder">
+                            Your generated prompt will appear here...
+                        </p>
+                    </div>
+
+                    <button class="copy-btn" id="copyBtn">
+                        📋 Copy Prompt
+                    </button>
+
+                    <div class="example">
+                        <h3>💡 Example Prompt</h3>
+                        <p>
+                            Act as a Computer Science Teacher.
+                            Explain Artificial Intelligence to college
+                            students using simple language. Include
+                            real-world examples and present the answer
+                            in bullet points.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for College Students | PromptCraft AI</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

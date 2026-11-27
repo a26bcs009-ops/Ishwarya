@@ -1,0 +1,246 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+    color: #263047;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #635bdb;
+}
+
+.tagline {
+    color: #68738a;
+    font-size: 14px;
+}
+
+/* Intro */
+.intro {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    color: #343b70;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #68738a;
+    line-height: 1.7;
+}
+
+/* Main Content */
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+    margin: 20px 0 40px;
+}
+
+.form-section,
+.output-section {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(48, 50, 100, 0.08);
+}
+
+h2 {
+    color: #343b70;
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    color: #8991a5;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #3c4560;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1ed;
+    border-radius: 9px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+    background: #fafbff;
+    color: #263047;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #756be8;
+    box-shadow: 0 0 0 3px rgba(117, 107, 232, 0.12);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.generate-btn {
+    background: linear-gradient(135deg, #7166e8, #a15eea);
+    color: white;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(113, 102, 232, 0.3);
+}
+
+.clear-btn {
+    background: #f0f1f7;
+    color: #535c75;
+}
+
+.clear-btn:hover {
+    background: #e1e4ef;
+}
+
+.copy-btn {
+    background: #16a085;
+    color: white;
+}
+
+.copy-btn:hover {
+    background: #12856e;
+}
+
+/* Output */
+.output-box {
+    min-height: 260px;
+    padding: 20px;
+    background: #f8f8ff;
+    border: 1px dashed #b9b5e8;
+    border-radius: 12px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+    font-size: 14px;
+    color: #38405b;
+}
+
+.placeholder {
+    color: #a0a6b7;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.example {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f1f0ff;
+    border-left: 4px solid #7166e8;
+    border-radius: 9px;
+}
+
+.example h3 {
+    color: #635bdb;
+    margin-bottom: 12px;
+}
+
+.example p {
+    color: #626b82;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #81899b;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .form-section,
+    .output-section {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 94%;
+    }
+
+    .intro h1 {
+        font-size: 25px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+}
